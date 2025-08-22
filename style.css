@@ -1,0 +1,1054 @@
+/* Estilos gerais */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: #fff;
+    background-color: #fff; /* Fundo branco para a página inteira */
+}
+
+/* Estilos dos containers de página */
+.page-container {
+    background-color: #fff;
+    margin-bottom: 2rem; /* Espaço entre as páginas */
+}
+
+/* Estilos do cabeçalho principal (primeira página) */
+.main-header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3rem 4rem;
+    box-sizing: border-box;
+    background-color: #004FAD;
+    color: #fff;
+}
+
+.main-header .header-top {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.sophos-logo-text, .mini-sophos-logo-text {
+    font-family: sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.main-header .header-title {
+    font-size: 1.6rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+.main-header .header-bottom-info {
+    text-align: right;
+}
+
+.main-header .header-bottom-info p {
+    margin: 0;
+}
+
+.main-header .evaluation-by {
+    font-size: 0.8rem;
+}
+
+.main-header .evaluator-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.main-header .evaluator-title-box {
+    background-color: #fff;
+    display: inline-block;
+    padding: 0.2rem 1rem;
+    border-radius: 5px;
+    margin-top: 0.5rem;
+}
+
+.main-header .evaluator-title {
+    color: #000;
+    font-size: 0.8rem;
+    font-weight: bold;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.main-header .company-name,
+.main-header .evaluation-date {
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+/* Estilos do mini-cabeçalho (próximas páginas) */
+.mini-header {
+    background-color: #004FAD;
+    color: #fff;
+    padding: 1rem 4rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mini-sophos-logo-text {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.mini-header-title {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* Estilos do rodapé de página */
+.page-footer {
+    background-color: #004FAD;
+    color: #fff;
+    text-align: right;
+    padding: 0.5rem 4rem;
+    font-size: 0.8rem;
+}
+
+/* --- Estilos da Seção Principal (primeira página) --- */
+.main-content {
+    background-color: #fff;
+    color: #000;
+    padding: 4rem 4rem 2rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.text-column h2, .text-column h3 {
+    color: #004FAD;
+    font-weight: 300;
+}
+
+.text-column h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+.text-column h3 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.text-column p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.evaluation-result-card {
+    background-color: #004FAD;
+    color: #fff;
+    padding: 2rem;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.evaluation-result-card h2 {
+    font-weight: 300;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.percentage-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: conic-gradient(#F58220 41%, #0072CE 41%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem auto;
+    position: relative;
+}
+
+.circle-inner {
+    width: 120px;
+    height: 120px;
+    background-color: #004FAD;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-inner span {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.evaluation-result-card p {
+    margin: 0.5rem 0;
+    font-weight: 300;
+}
+
+/* --- Estilos do Gráfico de Radar --- */
+.radar-chart-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background-color: #fff;
+}
+
+.radar-chart-legend {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+}
+
+.legend-box {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #0072CE;
+    background-color: rgba(0, 114, 206, 0.2);
+    margin-right: 0.5rem;
+}
+
+.radar-chart-container {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+}
+
+/* --- Avaliação Básica --- */
+.basic-evaluation {
+    margin-top: 4rem;
+}
+
+.basic-evaluation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.basic-evaluation-header h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.status-bar {
+    display: flex;
+    height: 30px;
+    border-radius: 5px;
+    overflow: hidden;
+    color: #fff;
+    font-weight: bold;
+}
+
+.status-segment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nao-iniciado {
+    background-color: #92D0F0;
+    width: calc(28 / 57 * 100%);
+}
+
+.parcialmente-iniciado {
+    background-color: #4B8DC8;
+    width: calc(16 / 57 * 100%);
+}
+
+.concluido {
+    background-color: #004FAD;
+    width: calc(13 / 57 * 100%);
+}
+
+.legend {
+    margin-top: 1rem;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.legend-item::before {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-right: 0.5rem;
+    border-radius: 3px;
+}
+
+.nao-iniciado-legend::before {
+    background-color: #92D0F0;
+}
+
+.parcialmente-iniciado-legend::before {
+    background-color: #4B8DC8;
+}
+
+.concluido-legend::before {
+    background-color: #004FAD;
+}
+
+/* --- Barras de Progresso --- */
+.progress-bars-grid {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem 2rem;
+}
+
+.progress-bar-item {
+    background-color: #004FAD;
+    padding: 0.8rem 1rem;
+    border-radius: 5px;
+}
+
+.progress-bar-label {
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.progress-bar-background {
+    background-color: #0072CE;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    background-color: #F58220;
+    height: 100%;
+    border-radius: 5px;
+}
+
+
+/* --- Estilos da Seção de Cards (segunda página) --- */
+.cards-section {
+    background-color: #fff;
+    padding: 2rem 4rem;
+    color: #555;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.assessment-card {
+    background-color: #f7f9fc;
+    border: 1px solid #e0e6ef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #e0e6ef;
+    padding-bottom: 1.5rem;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+    background-color: #004FAD;
+    border: none;
+}
+
+.icon-circle i {
+    font-size: 28px;
+    color: #fff;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #004FAD;
+    margin-bottom: 0.25rem;
+}
+
+.status-label {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: fit-content;
+    margin-bottom: 0.5rem;
+}
+
+.status-moderado { background-color: #F58220; }
+.status-em-risco { background-color: #E21D1D; }
+.status-avancar { background-color: #048C04; }
+
+.score, .total-items {
+    font-size: 0.85rem;
+    margin: 0;
+    color: #555;
+}
+
+.score {
+    font-weight: bold;
+}
+
+/* Estilos da lista de itens e barras de progresso */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.item-progress {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 
+        "name percentage"
+        "bar bar";
+    align-items: center;
+    margin-bottom: 0.3rem;
+}
+
+.item-name {
+    grid-area: name;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.item-percentage {
+    grid-area: percentage;
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: bold;
+    text-align: right;
+}
+
+.progress-bar-container {
+    grid-area: bar;
+    height: 10px;
+    background-color: #e9e9e9;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 0.4rem;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    border-radius: 6px;
+}
+
+.progress-bar-fill.orange { background-color: #F58220; }
+.progress-bar-fill.green { background-color: #048C04; }
+.progress-bar-fill.gray { background-color: #c9c9c9; }
+
+
+/* --- Estilos da Seção de Detalhes (terceira página) --- */
+.detail-section {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2.5rem;
+    padding: 2.5rem 4rem;
+    background-color: #fff;
+}
+
+.left-panel {
+    background-color: #f7f9fc;
+    border: 1px solid #e0e6ef;
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+/* Header do painel esquerdo */
+.header-card-detail {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e0e6ef;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.header-info-detail {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-info-detail .card-title-detail {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #004FAD;
+    margin-bottom: 0.8rem;
+}
+
+.header-info-detail p {
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Barra de Conformidade */
+.compliance-bar-section {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #004FAD;
+    font-weight: bold;
+    padding: 0.5rem 0.8rem;
+    background-color: #004FAD;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.compliance-bar-section p {
+    color: #fff;
+    margin: 0;
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    min-width: 95px;
+}
+
+.compliance-bar-section .bar-container {
+    height: 10px;
+    background-color: #c4d7e6;
+    border-radius: 5px;
+    overflow: hidden;
+    flex-grow: 1;
+    min-width: 70px;
+    max-width: 120px;
+}
+
+.compliance-bar-section .bar-fill {
+    height: 100%;
+    background-color: #F58220;
+}
+
+.compliance-bar-section .bar-percentage {
+    font-size: 0.85rem;
+    color: #fff;
+    flex-shrink: 0;
+    min-width: 38px;
+    text-align: center;
+}
+
+.compliance-bar-section .bar-status {
+    background-color: #E21D1D;
+    color: #fff;
+    font-size: 0.65rem;
+    padding: 0.12rem 0.4rem;
+    border-radius: 8px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    min-width: 50px;
+    text-align: center;
+    max-width: 70px;
+    overflow: hidden;
+}
+
+/* Cores baseadas no percentual */
+.compliance-bar-section .bar-status.status-verde {
+    background-color: #048C04;
+}
+
+.compliance-bar-section .bar-status.status-laranja {
+    background-color: #F58220;
+}
+
+.compliance-bar-section .bar-status.status-vermelho {
+    background-color: #E21D1D;
+}
+
+/* Cores automáticas baseadas no percentual - baseado nas imagens */
+.compliance-bar-section .bar-status[data-percent="100"] {
+    background-color: #048C04; /* Verde para 100% */
+}
+
+.compliance-bar-section .bar-status[data-percent="75"] {
+    background-color: #048C04; /* Verde para 75% */
+}
+
+.compliance-bar-section .bar-status[data-percent="56"] {
+    background-color: #F58220; /* Laranja para 56% (RESPONDER) */
+}
+
+.compliance-bar-section .bar-status[data-percent="50"] {
+    background-color: #F58220; /* Laranja para 50% (IDENTIFICAR) */
+}
+
+.compliance-bar-section .bar-status[data-percent="38"] {
+    background-color: #F58220; /* Laranja para 38% */
+}
+
+.compliance-bar-section .bar-status[data-percent="33"] {
+    background-color: #F58220; /* Laranja para 33% */
+}
+
+.compliance-bar-section .bar-status[data-percent="30"] {
+    background-color: #F58220; /* Laranja para 30% */
+}
+
+.compliance-bar-section .bar-status[data-percent="29"] {
+    background-color: #E21D1D; /* Vermelho para 29% (PROTEGER) */
+}
+
+.compliance-bar-section .bar-status[data-percent="28"] {
+    background-color: #E21D1D; /* Vermelho para 28% (GOVERNAR) */
+}
+
+.compliance-bar-section .bar-status[data-percent="25"] {
+    background-color: #E21D1D; /* Vermelho para 25% (DETECTAR) */
+}
+
+.compliance-bar-section .bar-status[data-percent="17"] {
+    background-color: #E21D1D; /* Vermelho para 17% */
+}
+
+.compliance-bar-section .bar-status[data-percent="0"] {
+    background-color: #E21D1D; /* Vermelho para 0% */
+}
+
+/* Sistema de cores baseado em faixas de percentual - baseado nas imagens */
+.compliance-bar-section .bar-status.percent-alto {
+    background-color: #048C04; /* Verde para 75%+ */
+}
+
+.compliance-bar-section .bar-status.percent-medio {
+    background-color: #F58220; /* Laranja para 50-74% */
+}
+
+.compliance-bar-section .bar-status.percent-baixo {
+    background-color: #E21D1D; /* Vermelho para 0-49% */
+}
+
+/* Subcategorias */
+.subcategories-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.subcategories-list h3 {
+    color: #555;
+    font-weight: normal;
+    margin: 0 0 1.2rem;
+}
+
+.subcategory-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 
+        "name percentage"
+        "bar bar";
+    align-items: center;
+    gap: 0.6rem 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.subcategory-item span {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.subcategory-item .progress-line {
+    grid-area: bar;
+    height: 10px;
+    background-color: #e9e9e9;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 0.4rem;
+}
+
+.subcategory-item .progress-fill {
+    height: 100%;
+    border-radius: 6px;
+    background-color: #F58220;
+}
+
+.subcategory-item .progress-fill.green { background-color: #048C04; }
+.subcategory-item .progress-fill.gray { background-color: #c9c9c9; }
+
+/* Avaliação Básica */
+.basic-evaluation-detail {
+    margin-top: 2.5rem;
+}
+
+.basic-evaluation-header-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.basic-evaluation-header-detail h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.status-bar-detail {
+    display: flex;
+    height: 35px;
+    border-radius: 6px;
+    overflow: hidden;
+    color: #fff;
+    font-weight: bold;
+}
+
+.status-segment-detail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.nao-iniciado-detail {
+    background-color: #92D0F0;
+    width: calc(2 / 9 * 100%);
+}
+
+.parcialmente-iniciado-detail {
+    background-color: #4B8DC8;
+    width: calc(4 / 9 * 100%);
+}
+
+.concluido-detail {
+    background-color: #004FAD;
+    width: calc(3 / 9 * 100%);
+}
+
+.legend-detail {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 2.5rem;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.legend-item-detail::before {
+    content: '';
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 0.6rem;
+    border-radius: 3px;
+}
+
+.nao-iniciado-legend::before { background-color: #92D0F0; }
+.parcialmente-iniciado-legend::before { background-color: #4B8DC8; }
+.concluido-legend::before { background-color: #004FAD; }
+
+/* --- Estilos do Painel Direito --- */
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding-left: 2rem;
+    border-left: 1px solid #e0e6ef;
+}
+
+.detailed-item h3 {
+    font-size: 1.5rem;
+    color: #004FAD;
+    font-weight: 300;
+    margin: 0 0 1.5rem;
+}
+
+.sub-item-header {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    color: #004FAD;
+    margin-bottom: 1.5rem;
+}
+
+.sub-item-title {
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.sub-item-bar-container {
+    height: 10px;
+    background-color: #e6e6e6;
+    border-radius: 6px;
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.sub-item-bar-fill {
+    height: 100%;
+    background-color: #F58220;
+    border-radius: 6px;
+}
+
+.sub-item-bar-fill.green { background-color: #048C04; }
+.sub-item-bar-fill.gray { background-color: #c9c9c9; }
+
+.sub-item-percentage {
+    font-weight: bold;
+    flex-shrink: 0;
+    min-width: 50px;
+    text-align: right;
+}
+
+.sub-item-description {
+    margin-bottom: 1.5rem;
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.sub-item-question {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.question-status-container {
+    display: flex;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.question-status-container .status-label {
+    font-size: 0.8rem;
+    padding: 0.4rem 1rem;
+    border-radius: 18px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: fit-content;
+    min-width: 130px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.status-parcialmente { background-color: #F58220; }
+.status-nao-iniciado { background-color: #E21D1D; }
+.status-concluido { background-color: #048C04; }
+
+
+.question-text {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    flex: 1;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.question-text p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.checkbox-container {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkbox-container.checked {
+    background-color: #004FAD;
+    border-color: #004FAD;
+}
+
+.checkbox-container i {
+    color: #fff;
+    font-size: 16px;
+    display: none;
+}
+
+.checkbox-container.checked i {
+    display: block;
+}
+
+.right-panel .status-label.status-nao-iniciado {
+    background-color: #E21D1D; /* Vermelho como nas imagens */
+}
+
+.right-panel .status-label.status-parcialmente {
+    background-color: #F58220; /* Laranja como nas imagens */
+}
+
+.right-panel .status-label.status-concluido {
+    background-color: #048C04; /* Verde como nas imagens */
+}
+
+.status-segment-detail.nao-iniciado-detail {
+    background-color: #92D0F0;
+}
+
+.status-segment-detail.parcialmente-iniciado-detail {
+    background-color: #4B8DC8;
+}
+
+.status-segment-detail.concluido-detail {
+    background-color: #004FAD;
+}
+
+/* Botão flutuante para download de PDF */
+.pdf-download-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #0072CE, #004FAD);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 114, 206, 0.4);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    color: white;
+    font-size: 24px;
+}
+
+.pdf-download-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(0, 114, 206, 0.6);
+    background: linear-gradient(135deg, #004FAD, #003366);
+}
+
+.pdf-download-button:active {
+    transform: translateY(-1px);
+}
+
+.pdf-download-button.loading {
+    background: linear-gradient(135deg, #6c757d, #495057);
+    cursor: not-allowed;
+}
+
+.pdf-download-button.loading i {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Estilos para o modal de progresso */
+.pdf-progress-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.pdf-progress-modal.show {
+    display: flex;
+}
+
+.pdf-progress-content {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+.pdf-progress-content h3 {
+    margin: 0 0 20px 0;
+    color: #0072CE;
+    font-size: 20px;
+}
+
+.pdf-progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.pdf-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0072CE, #004FAD);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.pdf-progress-text {
+    color: #666;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.pdf-progress-close {
+    background: #0072CE;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.pdf-progress-close:hover {
+    background: #004FAD;
+}

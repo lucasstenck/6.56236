@@ -1,0 +1,2247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Segurança Cibernética do NIST</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <div class="page-container first-page">
+        <header class="main-header">
+            <div class="header-top">
+                <span class="sophos-logo-text">SOPHOS</span>
+                <h1 class="header-title">Avaliação de Segurança Cibernética do NIST</h1>
+            </div>
+            <div class="header-bottom-info">
+                <p class="evaluation-by">Avaliação feita por:</p>
+                <p class="evaluator-name">MANOEL</p>
+                <div class="evaluator-title-box">
+                    <p class="evaluator-title">SR</p>
+                </div>
+                <p class="company-name">INN TECNOLOGIA</p>
+                <p class="evaluation-date">4 de agosto de 2025</p>
+            </div>
+        </header>
+        
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+        
+        <section class="main-content">
+            <div class="container">
+                <div class="grid-container">
+                    <div class="text-column">
+                        <h2>Estrutura de Segurança Cibernética do NIST</h2>
+                        <p>O NIST Cyber Security Framework é um guia voluntário, baseado em padrões, diretrizes e práticas existentes, para que as organizações possam gerenciar e reduzir melhor os riscos de segurança cibernética. Além de ajudar as organizações a gerenciar e reduzir riscos, ele foi desenvolvido para promover a comunicação sobre gestão de riscos e segurança cibernética entre as partes interessadas internas e externas da organização.</p>
+                        <h3>A Avaliação</h3>
+                        <p>Esta avaliação mede a maturidade da postura de segurança atual da sua organização em relação à Estrutura de Segurança Cibernética do NIST.</p>
+                    </div>
+                    <div class="evaluation-result-card">
+                        <h2>Resultado da Avaliação</h2>
+                        <div class="percentage-circle">
+                            <div class="circle-inner">
+                                <span>41%</span>
+                            </div>
+                        </div>
+                        <p>Avaliação de segurança cibernética do NIST</p>
+                        <p>Conformidade geral com</p>
+                    </div>
+                    <div class="radar-chart-section">
+                        <div class="radar-chart-legend">
+                            <div class="legend-item">
+                                <span class="legend-box"></span>
+                                <span>Assessment Result</span>
+                            </div>
+                        </div>
+                        <div class="radar-chart-container">
+                            <canvas id="radarChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation">
+                    <div class="basic-evaluation-header">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de 57 itens</span>
+                    </div>
+                    <div class="status-bar">
+                        <div class="status-segment nao-iniciado">28</div>
+                        <div class="status-segment parcialmente-iniciado">16</div>
+                        <div class="status-segment concluido">13</div>
+                    </div>
+                    <div class="legend">
+                        <span class="legend-item nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item concluido-legend">Concluído</span>
+                    </div>
+                </div>
+
+                <div class="progress-bars-grid">
+                    <div class="progress-bar-item">
+                        <div class="progress-bar-label">
+                            <span>Identificar</span>
+                            <span>50 %</span>
+                        </div>
+                        <div class="progress-bar-background">
+                            <div class="progress-bar-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-item">
+                        <div class="progress-bar-label">
+                            <span>Proteger</span>
+                            <span>29 %</span>
+                        </div>
+                        <div class="progress-bar-background">
+                            <div class="progress-bar-fill" style="width: 29%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-item">
+                        <div class="progress-bar-label">
+                            <span>Detectar</span>
+                            <span>25 %</span>
+                        </div>
+                        <div class="progress-bar-background">
+                            <div class="progress-bar-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-item">
+                        <div class="progress-bar-label">
+                            <span>Responder</span>
+                            <span>56 %</span>
+                        </div>
+                        <div class="progress-bar-background">
+                            <div class="progress-bar-fill" style="width: 56%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-item">
+                        <div class="progress-bar-label">
+                            <span>Recuperar</span>
+                            <span>100 %</span>
+                        </div>
+                        <div class="progress-bar-background">
+                            <div class="progress-bar-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-bar-item">
+                        <div class="progress-bar-label">
+                            <span>Governar</span>
+                            <span>28 %</span>
+                        </div>
+                        <div class="progress-bar-background">
+                            <div class="progress-bar-fill" style="width: 28%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="page-footer">
+            <p>Avaliação de Segurança Cibernética do NIST</p>
+        </div>
+    </div>
+
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="cards-section">
+            <div class="cards-grid">
+                <div class="assessment-card">
+                    <div class="card-header">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <div class="header-info">
+                            <span class="card-title">Identificar</span>
+                            <span class="status-label status-moderado">Moderado</span>
+                            <p class="score">Taxa de conformidade de 50 %</p>
+                            <p class="total-items">Total de 9 itens</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="item-progress">
+                            <span class="item-name">Gestão de ativos</span>
+                            <span class="item-percentage">50 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Ambiente de negócios</span>
+                            <span class="item-percentage">75 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill green" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Governança</span>
+                            <span class="item-percentage">0 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill gray" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Avaliação de risco</span>
+                            <span class="item-percentage">50 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Estratégia de Gestão de Riscos</span>
+                            <span class="item-percentage">75 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill green" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="assessment-card">
+                    <div class="card-header">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+                        <div class="header-info">
+                            <span class="card-title">Proteger</span>
+                            <span class="status-label status-em-risco">Em risco</span>
+                            <p class="score">Taxa de conformidade de 29 %</p>
+                            <p class="total-items">Total de 15 itens</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="item-progress">
+                            <span class="item-name">Controle de acesso</span>
+                            <span class="item-percentage">0 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill gray" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Segurança de Dados</span>
+                            <span class="item-percentage">50 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Processos e procedimentos de proteção de informações</span>
+                            <span class="item-percentage">30 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 30%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Tecnologia de Proteção</span>
+                            <span class="item-percentage">38 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 38%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="assessment-card">
+                    <div class="card-header">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <div class="header-info">
+                            <span class="card-title">Detectar</span>
+                            <span class="status-label status-em-risco">Em risco</span>
+                            <p class="score">Taxa de conformidade de 25 %</p>
+                            <p class="total-items">Total de 8 itens</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="item-progress">
+                            <span class="item-name">Anomalias e Eventos</span>
+                            <span class="item-percentage">33 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 33%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Monitoramento Contínuo de Segurança</span>
+                            <span class="item-percentage">25 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Processos de Detecção</span>
+                            <span class="item-percentage">17 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 17%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="assessment-card">
+                    <div class="card-header">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div class="header-info">
+                            <span class="card-title">Responder</span>
+                            <span class="status-label status-moderado">Moderado</span>
+                            <p class="score">Taxa de conformidade de 56 %</p>
+                            <p class="total-items">Total de 6 itens</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="item-progress">
+                            <span class="item-name">Planejamento de Resposta</span>
+                            <span class="item-percentage">100 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill green" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Análise</span>
+                            <span class="item-percentage">25 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Mitigação</span>
+                            <span class="item-percentage">50 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Melhorias</span>
+                            <span class="item-percentage">50 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="assessment-card">
+                    <div class="card-header">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+                        <div class="header-info">
+                            <span class="card-title">Recuperar</span>
+                            <span class="status-label status-avancar">Avançar</span>
+                            <p class="score">Taxa de conformidade de 100 %</p>
+                            <p class="total-items">Total de 1 item</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="item-progress">
+                            <span class="item-name">Planejamento de Recuperação</span>
+                            <span class="item-percentage">100 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill green" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="assessment-card">
+                    <div class="card-header">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-sitemap"></i>
+                        </div>
+                        <div class="header-info">
+                            <span class="card-title">Governar</span>
+                            <span class="status-label status-em-risco">Em risco</span>
+                            <p class="score">Taxa de conformidade de 28 %</p>
+                            <p class="total-items">Total de 18 itens</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="item-progress">
+                            <span class="item-name">Contexto Organizacional</span>
+                            <span class="item-percentage">17 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 17%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Estratégia de Gestão de Riscos</span>
+                            <span class="item-percentage">17 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 17%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Funções, responsabilidades e autoridades</span>
+                            <span class="item-percentage">33 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 33%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Política</span>
+                            <span class="item-percentage">25 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Supervisão</span>
+                            <span class="item-percentage">25 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                        <div class="item-progress">
+                            <span class="item-name">Gestão de Riscos da Cadeia de Suprimentos de Segurança Cibernética</span>
+                            <span class="item-percentage">50 %</span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill orange" style="width: 50%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Avaliação de Segurança Cibernética do NIST</p>
+        </div>
+    </div>
+    
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-identificar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">IDENTIFICAR</span>
+                        <p>Desenvolver a compreensão organizacional para gerenciar riscos de segurança cibernética para sistemas, ativos, dados e recursos.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 50%;"></div>
+                    </div>
+                    <span class="bar-percentage">50 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Gestão de ativos</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Ambiente de negócios</span>
+                        <span>75 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill green" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Governança</span>
+                        <span>0 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill gray" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Avaliação de risco</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Estratégia de Gestão de Riscos</span>
+                        <span>75 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill green" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">2</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">4</div>
+                        <div class="status-segment-detail concluido-detail">3</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Gestão de ativos</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 50%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">50 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalie ativos organizacionais, como dados, pessoal, dispositivos, sistemas e instalações, para determinar se eles são gerenciados de maneira consistente com seu nível de importância para a segurança cibernética da organização.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização delineou funções e responsabilidades de segurança cibernética para todos os funcionários e terceiros (por exemplo, fornecedores, clientes e contratados)?</p>
+                        </div>
+                        <div class="checkbox-container">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Ambiente de negócios</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill green" style="width: 75%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">75 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Identifique e priorize a missão, os objetivos, as partes interessadas e as atividades da organização para informar as funções, responsabilidades e decisões de gerenciamento de riscos de segurança cibernética.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você identificou sua posição em infraestrutura crítica e no setor?</p>
+                        </div>
+                        <div class="checkbox-container checked">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detailed-item">
+                    <h3>Governança</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill gray" style="width: 0%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">0 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalie as políticas e os procedimentos da organização para gerenciar e monitorar os requisitos operacionais, ambientais e regulatórios para informar e gerenciar o risco de segurança cibernética da organização.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização implementou controles de segurança para segurança da informação?</p>
+                        </div>
+                        <div class="checkbox-container">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-container">
+    <header class="mini-header">
+        <span class="mini-sophos-logo-text">SOPHOS</span>
+        <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+    </header>
+
+    <section class="detail-section">
+        <style>
+            .right-panel .status-nao-iniciado {
+                background-color: #92D0F0;
+            }
+
+            .right-panel .status-parcialmente {
+                background-color: #4B8DC8;
+            }
+
+            .right-panel .status-concluido {
+                background-color: #004FAD;
+            }
+        </style>
+        <div class="left-panel">
+            <div class="header-card-detail">
+                <div class="icon-circle icon-identificar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="header-info-detail">
+                    <span class="card-title-detail">IDENTIFICAR</span>
+                    <p>Desenvolver a compreensão organizacional para gerenciar riscos de segurança cibernética para sistemas, ativos, dados e recursos.</p>
+                </div>
+            </div>
+
+            <div class="compliance-bar-section">
+                <p>Taxa de conformidade:</p>
+                <div class="bar-container">
+                    <div class="bar-fill" style="width: 50%;"></div>
+                </div>
+                <span class="bar-percentage">50 %</span>
+                <span class="bar-status">Em risco</span>
+            </div>
+
+            <div class="subcategories-list">
+                <h3>Subcategorias</h3>
+                <div class="subcategory-item">
+                    <span>Gestão de ativos</span>
+                    <span>50 %</span>
+                    <div class="progress-line">
+                        <div class="progress-fill" style="width: 50%;"></div>
+                    </div>
+                </div>
+                <div class="subcategory-item">
+                    <span>Ambiente de negócios</span>
+                    <span>75 %</span>
+                    <div class="progress-line">
+                        <div class="progress-fill green" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="subcategory-item">
+                    <span>Governança</span>
+                    <span>0 %</span>
+                    <div class="progress-line">
+                        <div class="progress-fill gray" style="width: 0%;"></div>
+                    </div>
+                </div>
+                <div class="subcategory-item">
+                    <span>Avaliação de risco</span>
+                    <span>50 %</span>
+                    <div class="progress-line">
+                        <div class="progress-fill" style="width: 50%;"></div>
+                    </div>
+                </div>
+                <div class="subcategory-item">
+                    <span>Estratégia de Gestão de Riscos</span>
+                    <span>75 %</span>
+                    <div class="progress-line">
+                        <div class="progress-fill green" style="width: 75%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="basic-evaluation-detail">
+                <div class="basic-evaluation-header-detail">
+                    <h4>Avaliação Básica</h4>
+                    <span>Total de itens *INSERIR*</span>
+                </div>
+                <div class="status-bar-detail">
+                    <div class="status-segment-detail nao-iniciado-detail" style="width: calc(2 / 9 * 100%);">2</div>
+                    <div class="status-segment-detail parcialmente-iniciado-detail" style="width: calc(4 / 9 * 100%);">4</div>
+                    <div class="status-segment-detail concluido-detail" style="width: calc(3 / 9 * 100%);">3</div>
+                </div>
+                <div class="legend-detail">
+                    <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                    <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                    <span class="legend-item-detail concluido-legend">Concluído</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="detailed-item">
+                <h3>Avaliação de risco</h3>
+                <div class="sub-item-header">
+                    <span class="sub-item-title">Taxa de conformidade</span>
+                    <div class="sub-item-bar-container">
+                        <div class="sub-item-bar-fill" style="width: 50%;"></div>
+                    </div>
+                    <span class="sub-item-percentage">50 %</span>
+                </div>
+                <div class="sub-item-description">
+                    <p>Avalie o risco de segurança cibernética da organização no que diz respeito às operações, ativos e indivíduos da organização.</p>
+                </div>
+                <div class="sub-item-question">
+                    <div class="question-status-container">
+                        <span class="status-label status-nao-iniciado">Não iniciado</span>
+                    </div>
+                    <div class="question-text">
+                        <p>Você identificou e documentou vulnerabilidades de ativos?</p>
+                    </div>
+                    <div class="checkbox-container">
+                    </div>
+                </div>
+                <div class="sub-item-question">
+                    <div class="question-status-container">
+                        <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                    </div>
+                    <div class="question-text">
+                        <p>Você avaliou os riscos de ameaças, vulnerabilidades e potencial impacto nos negócios?</p>
+                    </div>
+                    <div class="checkbox-container">
+                    </div>
+                </div>
+                <div class="sub-item-question">
+                    <div class="question-status-container">
+                        <span class="status-label status-concluido">Concluído</span>
+                    </div>
+                    <div class="question-text">
+                        <p>Você é capaz de priorizar e responder aos riscos de segurança cibernética identificados?</p>
+                    </div>
+                    <div class="checkbox-container">
+                    </div>
+                </div>
+            </div>
+            <div class="detailed-item">
+                <h3>Estratégia de Gestão de Riscos</h3>
+                <div class="sub-item-header">
+                    <span class="sub-item-title">Taxa de conformidade</span>
+                    <div class="sub-item-bar-container">
+                        <div class="sub-item-bar-fill green" style="width: 75%;"></div>
+                    </div>
+                    <span class="sub-item-percentage">75 %</span>
+                </div>
+                <div class="sub-item-description">
+                    <p>Avalie as prioridades, resistências, tolerâncias a riscos e suposições estabelecidas pela organização, que são usadas para dar suporte às decisões de risco da organização.</p>
+                </div>
+                <div class="sub-item-question">
+                    <div class="question-status-container">
+                        <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                    </div>
+                    <div class="question-text">
+                        <p>Você avaliou a tolerância geral a riscos da sua organização?</p>
+                    </div>
+                    <div class="checkbox-container">
+                    </div>
+                </div>
+                <div class="sub-item-question">
+                    <div class="question-status-container">
+                        <span class="status-label status-concluido">Concluído</span>
+                    </div>
+                    <div class="question-text">
+                        <p>Existem processos para determinar o nível aceitável de risco para as ameaças de segurança cibernética da sua organização?</p>
+                    </div>
+                    <div class="checkbox-container">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="page-footer">
+        <p>Identificar</p>
+    </div>
+</div>
+
+    <!-- Seção PROTEGER detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-proteger">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">PROTEGER</span>
+                        <p>Desenvolver e implementar salvaguardas adequadas para garantir a entrega de serviços de infraestrutura crítica.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 29%;"></div>
+                    </div>
+                    <span class="bar-percentage">29 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Controle de acesso</span>
+                        <span>0 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill gray" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Segurança de Dados</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Processos e procedimentos de proteção de informações</span>
+                        <span>30 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 30%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Tecnologia de Proteção</span>
+                        <span>38 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 38%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">9</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">3</div>
+                        <div class="status-segment-detail concluido-detail">3</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Controle de acesso</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 0%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">0 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalia os processos organizacionais para limitar o acesso a ativos e instalações a usuários, dispositivos, atividades e transações autorizados.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização gerencia identidades e credenciais para dispositivos e usuários autorizados?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização gerencia o acesso remoto?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>A organização protege a integridade da rede e utiliza segregação de rede apropriada?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Segurança de Dados</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 50%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">50 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Gerencie adequadamente todas as informações e registros da organização de acordo com a estratégia de risco da organização para proteger a confidencialidade, integridade e disponibilidade das informações.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você protege dados em repouso contra acesso não autorizado?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você protege dados em trânsito contra interceptação ou destinatários não autorizados?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Vocês protegem contra vazamentos de dados confidenciais (acidentais ou intencionais)?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Proteger</p>
+        </div>
+    </div>
+
+    <!-- Segunda seção PROTEGER detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-proteger">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">PROTEGER</span>
+                        <p>Desenvolver e implementar salvaguardas adequadas para garantir a entrega de serviços de infraestrutura crítica.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 29%;"></div>
+                    </div>
+                    <span class="bar-percentage">29 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Controle de acesso</span>
+                        <span>0 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill gray" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Segurança de Dados</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Processos e procedimentos de proteção de informações</span>
+                        <span>30 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 30%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Tecnologia de Proteção</span>
+                        <span>38 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 38%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">3</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">3</div>
+                        <div class="status-segment-detail concluido-detail">3</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Processos e procedimentos de proteção de informações</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 30%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">30 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>As políticas, processos e procedimentos de segurança da organização são mantidos e gerenciam adequadamente a proteção dos sistemas de informação e ativos.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização aprimora continuamente seus processos de proteção?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização tem um procedimento para gerenciar planos de resposta e recuperação?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização testa rotineiramente planos de resposta e recuperação?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização inclui elementos de segurança cibernética nas práticas de recursos humanos?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você desenvolveu e implementou um plano de gerenciamento de vulnerabilidades?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Tecnologia de Proteção</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 38%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">38 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>A segurança e a resiliência de sistemas e ativos são gerenciadas por meio do uso de soluções de segurança tecnológica que sejam consistentes com políticas, procedimentos e acordos relacionados.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização cria, documenta, implementa e revisa registros de auditoria/log?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização protege e restringe o uso de mídia removível?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você limita os sistemas de acesso e ativos ao nível mínimo necessário para manter as funções normais?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você tem estratégias para proteger as comunicações e controlar as redes?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Proteger</p>
+        </div>
+    </div>
+
+    <!-- Primeira seção DETECTAR detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-detectar">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">DETECTAR</span>
+                        <p>Desenvolver e implementar as atividades adequadas para identificar a ocorrência de um evento de segurança cibernética.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 25%;"></div>
+                    </div>
+                    <span class="bar-percentage">25 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Anomalias e Eventos</span>
+                        <span>33 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 33%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Monitoramento Contínuo de Segurança</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Processos de Detecção</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">5</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">2</div>
+                        <div class="status-segment-detail concluido-detail">1</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Anomalias e Eventos</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 33%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">33 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalia a capacidade da organização de detectar atividades incomuns em tempo hábil e entender os impactos potenciais de eventos cibernéticos.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização analisa eventos detectados para entender alvos e métodos de ataque?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização determina o impacto dos eventos detectados?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização estabelece regularmente níveis de alerta de incidentes?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Monitoramento Contínuo de Segurança</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 25%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">25 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalia processos organizacionais para monitoramento rotineiro de sistemas de informação e ativos para identificar eventos de segurança cibernética e testar continuamente a eficácia das medidas preventivas atuais.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização monitora a atividade da rede para detectar eventos de segurança cibernética?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização monitora vulnerabilidades do sistema por meio de varreduras regulares de vulnerabilidades?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Detectar</p>
+        </div>
+    </div>
+
+    <!-- Segunda seção DETECTAR detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-detectar">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">DETECTAR</span>
+                        <p>Desenvolver e implementar as atividades adequadas para identificar a ocorrência de um evento de segurança cibernética.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 25%;"></div>
+                    </div>
+                    <span class="bar-percentage">25 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Anomalias e Eventos</span>
+                        <span>33 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 33%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Monitoramento Contínuo de Segurança</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Processos de Detecção</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">5</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">2</div>
+                        <div class="status-segment-detail concluido-detail">1</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Processos de Detecção</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 17%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">17 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalie a manutenção e os testes dos processos e procedimentos de detecção de uma organização para garantir conscientização oportuna e adequada de eventos incomuns.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Você pratica a responsabilização pela detecção tendo funções e responsabilidades de pessoal bem definidas?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização testa regularmente os processos de detecção?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização modifica e melhora continuamente os processos de detecção utilizados?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Detectar</p>
+        </div>
+    </div>
+
+    <!-- Primeira seção RESPONDER detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-responder">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">RESPONDER</span>
+                        <p>Desenvolver e implementar as atividades apropriadas para tomar medidas em relação a um incidente de segurança cibernética detectado.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 56%;"></div>
+                    </div>
+                    <span class="bar-percentage">56 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Planejamento de Resposta</span>
+                        <span>100 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill green" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Análise</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Mitigação</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Melhorias</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">2</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">2</div>
+                        <div class="status-segment-detail concluido-detail">2</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Planejamento de Resposta</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill green" style="width: 100%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">100 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalia a capacidade da organização de executar e manter processos e procedimentos de resposta para responder em tempo hábil a eventos de segurança cibernética detectados.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização pode executar um plano de resposta durante ou após um evento cibernético detectado?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Análise</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 25%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">25 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Realiza análises de processos de resposta para garantir uma resposta apropriada e dar suporte às atividades de recuperação.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização é capaz de investigar notificações de sistemas de detecção?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização pode realizar análises forenses em incidentes descobertos?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Responder</p>
+        </div>
+    </div>
+
+    <!-- Segunda seção RESPONDER detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-responder">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">RESPONDER</span>
+                        <p>Desenvolver e implementar as atividades apropriadas para tomar medidas em relação a um incidente de segurança cibernética detectado.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 56%;"></div>
+                    </div>
+                    <span class="bar-percentage">56 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Planejamento de Resposta</span>
+                        <span>100 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill green" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Análise</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Mitigação</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Melhorias</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">2</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">2</div>
+                        <div class="status-segment-detail concluido-detail">2</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Mitigação</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 50%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">50 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Possui processos para conter, mitigar os efeitos e erradicar um evento de segurança cibernética.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização possui processos para conter eventos associados a um incidente de segurança cibernética?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização é capaz de mitigar eventos associados a um incidente de segurança cibernética?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Melhorias</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 50%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">50 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Utiliza lições aprendidas com atividades de detecção e resposta para melhorar processos.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização revisa incidentes passados regularmente para melhorar processos associados ao cenário cibernético em constante mudança?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Responder</p>
+        </div>
+    </div>
+
+    <!-- Seção RECUPERAR detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-recuperar">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">RECUPERAR</span>
+                        <p>Desenvolva e implemente atividades apropriadas para manter planos de resiliência e restaurar quaisquer recursos ou serviços que foram prejudicados devido a um incidente de segurança cibernética.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill green" style="width: 100%;"></div>
+                    </div>
+                    <span class="bar-percentage">100 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Planejamento de Recuperação</span>
+                        <span>100 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill green" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail concluido-detail">1</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Planejamento de Recuperação</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill green" style="width: 100%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">100 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalia a capacidade organizacional de executar e manter processos e procedimentos de recuperação para garantir resposta oportuna a eventos de segurança cibernética detectados.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização pode executar um plano de recuperação durante ou após um evento?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Recuperar</p>
+        </div>
+    </div>
+
+    <!-- Primeira seção GOVERNAR detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-governar">
+                        <i class="fa-solid fa-sitemap"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">GOVERNAR</span>
+                        <p>Estabelece a estrutura para direcionar os esforços de segurança cibernética, com foco na supervisão estratégica, definição de políticas e processos de tomada de decisão essenciais para proteger a integridade organizacional.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 28%;"></div>
+                    </div>
+                    <span class="bar-percentage">28 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Contexto Organizacional</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Estratégia de Gestão de Riscos</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Funções, responsabilidades e autoridades</span>
+                        <span>33 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 33%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Política</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Supervisão</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Gestão de Riscos da Cadeia de Suprimentos de Segurança Cibernética</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">10</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Contexto Organizacional</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 17%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">17 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Avalie as condições e os requisitos específicos da organização, incluindo demandas regulatórias e ambientes operacionais, que moldam suas práticas e objetivos de segurança cibernética.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização identificou as partes interessadas internas relevantes e suas expectativas relacionadas à segurança cibernética (por exemplo, expectativas de desempenho e risco de executivos, diretores e consultores; expectativas culturais dos funcionários)?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização alinhou a estratégia de segurança cibernética com os requisitos legais, regulatórios e contratuais?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização criou um inventário das dependências de recursos externos (por exemplo, instalações, provedores de hospedagem baseados em nuvem) e seus relacionamentos com ativos organizacionais e funções comerciais?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Estratégia de Gestão de Riscos</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 17%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">17 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Prioriza e aborda os riscos de segurança cibernética com base na tolerância a riscos e nas prioridades de negócios da organização, garantindo a alocação estratégica de recursos para mitigação eficaz de riscos.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização estabeleceu objetivos mensuráveis para gerenciamento de riscos de segurança cibernética?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização agregou e gerenciou riscos de segurança cibernética juntamente com outros riscos corporativos?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização determinou como atualizar executivos seniores, diretores e gerentes sobre a postura de segurança cibernética da organização em intervalos acordados?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Governar</p>
+        </div>
+    </div>
+
+    <!-- Segunda seção GOVERNAR detalhada -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-governar">
+                        <i class="fa-solid fa-sitemap"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">GOVERNAR</span>
+                        <p>Estabelece a estrutura para direcionar os esforços de segurança cibernética, com foco na supervisão estratégica, definição de políticas e processos de tomada de decisão essenciais para proteger a integridade organizacional.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 28%;"></div>
+                    </div>
+                    <span class="bar-percentage">28 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Contexto Organizacional</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Estratégia de Gestão de Riscos</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Funções, responsabilidades e autoridades</span>
+                        <span>33 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 33%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Política</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Supervisão</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Gestão de Riscos da Cadeia de Suprimentos de Segurança Cibernética</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">5</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">3</div>
+                        <div class="status-segment-detail concluido-detail">2</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Funções, responsabilidades e autoridades</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 33%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">33 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Define e comunica claramente os deveres e poderes das funções organizacionais, garantindo que todos os membros da equipe entendam suas responsabilidades na manutenção da segurança cibernética.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Os líderes da sua organização (por exemplo, diretores) concordam com suas funções e responsabilidades no desenvolvimento, implementação e avaliação da estratégia de segurança cibernética da organização?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização documentou quem é responsável pelas atividades de gerenciamento de riscos de segurança cibernética e como essas equipes e indivíduos devem ser consultados e informados?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização integra considerações de gerenciamento de riscos de segurança cibernética aos processos de recursos humanos (por exemplo, triagem de pessoal, integração, notificação de mudanças, desligamento)?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Política</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 25%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">25 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Desenvolve e implementa políticas que determinam a governança de segurança cibernética e as práticas de gerenciamento de riscos da organização, fornecendo uma estrutura para ação e conformidade.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização criou e manteve uma política de gerenciamento de riscos compreensível e utilizável, com declarações de intenção, expectativas e direção da administração?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização atualiza a política com base em revisões periódicas dos resultados do gerenciamento de riscos de segurança cibernética para garantir que a política e os procedimentos mantenham adequadamente o risco em um nível aceitável?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Governar</p>
+        </div>
+    </div>
+
+    <!-- Terceira seção GOVERNAR detalhada (final) -->
+    <div class="page-container">
+        <header class="mini-header">
+            <span class="mini-sophos-logo-text">SOPHOS</span>
+            <span class="mini-header-title">Avaliação de Segurança Cibernética do NIST</span>
+        </header>
+
+        <section class="detail-section">
+            <div class="left-panel">
+                <div class="header-card-detail">
+                    <div class="icon-circle icon-governar">
+                        <i class="fa-solid fa-sitemap"></i>
+                    </div>
+                    <div class="header-info-detail">
+                        <span class="card-title-detail">GOVERNAR</span>
+                        <p>Estabelece a estrutura para direcionar os esforços de segurança cibernética, com foco na supervisão estratégica, definição de políticas e processos de tomada de decisão essenciais para proteger a integridade organizacional.</p>
+                    </div>
+                </div>
+
+                <div class="compliance-bar-section">
+                    <p>Taxa de conformidade:</p>
+                    <div class="bar-container">
+                        <div class="bar-fill" style="width: 28%;"></div>
+                    </div>
+                    <span class="bar-percentage">28 %</span>
+                    <span class="bar-status">Em risco</span>
+                </div>
+
+                <div class="subcategories-list">
+                    <h3>Subcategorias</h3>
+                    <div class="subcategory-item">
+                        <span>Contexto Organizacional</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Estratégia de Gestão de Riscos</span>
+                        <span>17 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 17%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Funções, responsabilidades e autoridades</span>
+                        <span>33 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 33%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Política</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Supervisão</span>
+                        <span>25 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                    <div class="subcategory-item">
+                        <span>Gestão de Riscos da Cadeia de Suprimentos de Segurança Cibernética</span>
+                        <span>50 %</span>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basic-evaluation-detail">
+                    <div class="basic-evaluation-header-detail">
+                        <h4>Avaliação Básica</h4>
+                        <span>Total de itens *INSERIR*</span>
+                    </div>
+                    <div class="status-bar-detail">
+                        <div class="status-segment-detail nao-iniciado-detail">5</div>
+                        <div class="status-segment-detail parcialmente-iniciado-detail">3</div>
+                        <div class="status-segment-detail concluido-detail">2</div>
+                    </div>
+                    <div class="legend-detail">
+                        <span class="legend-item-detail nao-iniciado-legend">Não iniciado</span>
+                        <span class="legend-item-detail parcialmente-iniciado-legend">Parcialmente iniciado</span>
+                        <span class="legend-item-detail concluido-legend">Concluído</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="detailed-item">
+                    <h3>Funções, responsabilidades e autoridades</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 33%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">33 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Define e comunica claramente os deveres e poderes das funções organizacionais, garantindo que todos os membros da equipe entendam suas responsabilidades na manutenção da segurança cibernética.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Os líderes da sua organização (por exemplo, diretores) concordam com suas funções e responsabilidades no desenvolvimento, implementação e avaliação da estratégia de segurança cibernética da organização?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização documentou quem é responsável pelas atividades de gerenciamento de riscos de segurança cibernética e como essas equipes e indivíduos devem ser consultados e informados?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-concluido">Concluído</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização integra considerações de gerenciamento de riscos de segurança cibernética aos processos de recursos humanos (por exemplo, triagem de pessoal, integração, notificação de mudanças, desligamento)?</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="detailed-item">
+                    <h3>Política</h3>
+                    <div class="sub-item-header">
+                        <span class="sub-item-title">Taxa de conformidade</span>
+                        <div class="sub-item-bar-container">
+                            <div class="sub-item-bar-fill" style="width: 25%;"></div>
+                        </div>
+                        <span class="sub-item-percentage">25 %</span>
+                    </div>
+                    <div class="sub-item-description">
+                        <p>Desenvolve e implementa políticas que determinam a governança de segurança cibernética e as práticas de gerenciamento de riscos da organização, fornecendo uma estrutura para ação e conformidade.</p>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-parcialmente">Parcialmente iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização criou e manteve uma política de gerenciamento de riscos compreensível e utilizável, com declarações de intenção, expectativas e direção da administração?</p>
+                        </div>
+                    </div>
+                    <div class="sub-item-question">
+                        <div class="question-status-container">
+                            <span class="status-label status-nao-iniciado">Não iniciado</span>
+                        </div>
+                        <div class="question-text">
+                            <p>Sua organização atualiza a política com base em revisões periódicas dos resultados do gerenciamento de riscos de segurança cibernética para garantir que a política e os procedimentos mantenham adequadamente o risco em um nível aceitável?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-footer">
+            <p>Governar</p>
+        </div>
+    </div>
+
+    <!-- Botão flutuante para download de PDF -->
+    <div class="pdf-download-button" id="pdfDownloadBtn" title="Baixar PDF">
+        <i class="fa-solid fa-file-pdf"></i>
+    </div>
+
+    <script src="pdf-styles.js"></script>
+    <script src="pdf-pages.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
