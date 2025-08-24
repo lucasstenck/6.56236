@@ -8,6 +8,29 @@
     
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     
+    <!-- HTML2Canvas para captura de screenshots -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <!-- jsPDF para geração de PDFs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    
+    <!-- Fallback para jsPDF se a versão principal não carregar -->
+    <script>
+        // Verifica se jsPDF foi carregado corretamente
+        if (typeof window.jsPDF === 'undefined') {
+            console.warn('jsPDF não foi carregado, tentando carregar versão alternativa...');
+            const script = document.createElement('script');
+            script.src = 'https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js';
+            script.onload = function() {
+                console.log('jsPDF carregado com sucesso via fallback');
+            };
+            script.onerror = function() {
+                console.error('Falha ao carregar jsPDF via fallback');
+            };
+            document.head.appendChild(script);
+        }
+    </script>
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
